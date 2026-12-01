@@ -11,5 +11,5 @@ Hope I can become better.
 I usually don't do this typa stuff unless I'm excited about learning something new, but future me, by the time you revisit this I hope you're proud of yourself
 
 
-Yours truly
+Yours truly,  
 Sammy/Sam(whatever y'all like but I prefer Arian).
